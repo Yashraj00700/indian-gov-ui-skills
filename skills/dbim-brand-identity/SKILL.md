@@ -14,7 +14,7 @@ performance — plus appendices for websites, forms, social media, mobile apps, 
 responsibilities and a compliance matrix.
 
 **This skill was built from the manual's own text** — 177 pages, read from the official
-flipbook at `dbimtoolkit.digifootprint.gov.in/dbim-flipbook/`. The manual is Government of
+flipbook at `dbimtoolkit.digifootprint.gov.in/dbim-flipbook/index.html`. The manual is Government of
 India material and is **not redistributed here**; run `scripts/fetch-dbim-manual.py` to
 reconstruct `dbim-v3-manual-full-text.txt` locally, then grep it before asserting anything
 this skill doesn't cover.

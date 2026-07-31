@@ -26,11 +26,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate skill structure
-        run: python3 scripts/validate.py
-
+      # Must run before validate.py: the dbim-brand-identity skill references
+      # this file, and it is deliberately not committed.
       - name: Fetch DBIM manual text (not committed — GoI material)
         run: python3 scripts/fetch-dbim-manual.py
+
+      - name: Validate skill structure
+        run: python3 scripts/validate.py
 
       - name: Audit factual claims against source
         run: python3 scripts/audit.py
@@ -59,7 +61,7 @@ jobs:
             "https://www.ux4g.gov.in/" \
             "https://cdn.ux4g.gov.in/UX4G@3.0.18/index.css" \
             "https://doc.ux4g.gov.in/web/catalog.json" \
-            "https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/"
+            "https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/files/search/book_config.js"
           do
             code=$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 45 \
                    -A "indian-gov-ui-skills CI" "$u" || echo 000)

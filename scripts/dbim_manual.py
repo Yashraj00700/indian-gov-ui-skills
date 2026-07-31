@@ -21,7 +21,7 @@ with open(os.path.join(OUT, "DBIM-v3-full-text.txt"), "w", encoding="utf-8") as 
     f.write("Digital Brand Identity Manual, Version 3 (January 2025)\n"
             "Digital Governance Division, Ministry of Electronics and Information Technology,\n"
             "Government of India.\n"
-            "Source: https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/ (flipbook text layer)\n")
+            "Source: https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/index.html (flipbook text layer)\n")
     for c in clean:
         if c["chars"]:
             f.write(f"\n\n===== PAGE {c['page']} =====\n{c['text']}")

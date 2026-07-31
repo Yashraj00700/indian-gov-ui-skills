@@ -6,7 +6,7 @@ so you can go to the source.
 
 This is a **derived summary**, not the appendix itself. For the authoritative wording, run
 `scripts/fetch-dbim-manual.py` and read Appendix F in `dbim-v3-manual-full-text.txt`, or
-open the flipbook at <https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/>.
+open the flipbook at <https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/index.html>.
 
 There are two checklists. **F.1 applies to every government organization. F.2 applies
 additionally to Central Ministries and Departments** — ministries must satisfy both.

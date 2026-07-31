@@ -30,7 +30,7 @@ HEADER = """Digital Brand Identity Manual, Version 3 (January 2025)
 Digital Governance Division, Ministry of Electronics and Information Technology,
 Government of India.
 
-Source: https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/ (flipbook text layer)
+Source: https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/index.html (flipbook text layer)
 Retrieved locally by scripts/fetch-dbim-manual.py — not redistributed with this repo.
 This is Government of India material, reproduced here for reference only.
 """
@@ -45,7 +45,7 @@ def main():
     except Exception as e:
         sys.exit(f"ERROR: could not fetch the flipbook source: {e}\n"
                  f"The manual is also readable at "
-                 f"https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/")
+                 f"https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/index.html")
 
     m = re.search(r"var\s+textForPages\s*=\s*(\[.*\])\s*;?\s*$", raw, re.S)
     if not m:
