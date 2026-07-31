@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img"
+     aria-label="19 of 24 CSS token names in UX4G's official AI documentation do not exist in the shipped CSS">
+  <title>The UX4G token trap: 19 of 24 documented token names do not exist</title>
+  <style>
+    :root { color-scheme: light dark; }
+    .bg     { fill: #ffffff; }
+    .card   { fill: #fdfcff; stroke: #e8e3f5; }
+    .title  { fill: #16121f; }
+    .sub    { fill: #5a5269; }
+    .muted  { fill: #7b7389; }
+    .badbg  { fill: #fff1f1; stroke: #f3c2c2; }
+    .badtx  { fill: #b42222; }
+    .badico { fill: #d33030; }
+    .okbg   { fill: #eefaf4; stroke: #a9e2cc; }
+    .oktx   { fill: #03684c; }
+    .okico  { fill: #0a8f68; }
+    .code   { fill: #2f2a3d; }
+    .codebg { fill: #f6f4fd; stroke: #e2dcf6; }
+    .warn   { fill: #8a4b00; }
+    .warnbg { fill: #fff7e8; stroke: #f0d59b; }
+    @media (prefers-color-scheme: dark) {
+      .bg     { fill: #0d0b14; }
+      .card   { fill: #14111f; stroke: #2a2340; }
+      .title  { fill: #f4f2fa; }
+      .sub    { fill: #b6afc9; }
+      .muted  { fill: #8b83a3; }
+      .badbg  { fill: #2a1215; stroke: #6d2b2f; }
+      .badtx  { fill: #ff9b9b; }
+      .badico { fill: #ff6b6b; }
+      .okbg   { fill: #0e2620; stroke: #2d6b53; }
+      .oktx   { fill: #6ee7b7; }
+      .okico  { fill: #34d399; }
+      .code   { fill: #d8d2ea; }
+      .codebg { fill: #191428; stroke: #322a4d; }
+      .warn   { fill: #f5c26b; }
+      .warnbg { fill: #2a1f0c; stroke: #6d552a; }
+    }
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <rect class="bg" width="1200" height="620"/>
+
+  <text class="title" x="48" y="58" font-size="30" font-weight="700" letter-spacing="-.5">
+    UX4G's own AI documentation lists tokens that don't exist
+  </text>
+  <text class="sub" x="48" y="90" font-size="16.5">
+    Every <tspan class="mono" font-size="15">--ux4g-*</tspan> name in <tspan class="mono" font-size="15">ux4g.gov.in/llms-full.txt</tspan>, checked against all 145 shipped CSS files at <tspan class="mono" font-size="15">cdn.ux4g.gov.in/UX4G@3.0.18/</tspan>
+  </text>
+
+  <!-- score bar -->
+  <g transform="translate(48,116)">
+    <rect class="badbg" x="0" y="0" width="874" height="30" rx="6" stroke-width="1.2"/>
+    <rect class="okbg" x="874" y="0" width="230" height="30" rx="6" stroke-width="1.2"/>
+    <text class="badtx" x="437" y="20" font-size="14" font-weight="700" text-anchor="middle">19 of 24 — do not exist anywhere in the CSS</text>
+    <text class="oktx"  x="989" y="20" font-size="14" font-weight="700" text-anchor="middle">5 are real</text>
+  </g>
+
+  <!-- FICTIONAL -->
+  <text class="badtx" x="48" y="186" font-size="13.5" font-weight="700" letter-spacing=".7">DOCUMENTED BUT FICTIONAL — 0 OCCURRENCES</text>
+
+  <g class="mono" font-size="13.5">
+    <!-- row helper: each chip 268 wide, 30 tall -->
+    <g transform="translate(48,198)">
+      <g><rect class="badbg" x="0"   y="0" width="268" height="30" rx="6" stroke-width="1.1"/><path class="badico" d="M14 9l8 8M22 9l-8 8" stroke="currentColor" stroke-width="0"/><text class="badico" x="12" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="30" y="20">--ux4g-space-xs</text></g>
+      <g><rect class="badbg" x="284" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="296" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="314" y="20">--ux4g-space-sm</text></g>
+      <g><rect class="badbg" x="568" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="580" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="598" y="20">--ux4g-space-md</text></g>
+      <g><rect class="badbg" x="852" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="864" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="882" y="20">--ux4g-space-lg</text></g>
+    </g>
+    <g transform="translate(48,234)">
+      <g><rect class="badbg" x="0"   y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="12"  y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="30"  y="20">--ux4g-space-xl</text></g>
+      <g><rect class="badbg" x="284" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="296" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="314" y="20">--ux4g-space-4xl</text></g>
+      <g><rect class="badbg" x="568" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="580" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="598" y="20">--ux4g-shadow-sm</text></g>
+      <g><rect class="badbg" x="852" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="864" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="882" y="20">--ux4g-shadow-md</text></g>
+    </g>
+    <g transform="translate(48,270)">
+      <g><rect class="badbg" x="0"   y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="12"  y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="30"  y="20">--ux4g-shadow-lg</text></g>
+      <g><rect class="badbg" x="284" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="296" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="314" y="20">--ux4g-shadow-xl</text></g>
+      <g><rect class="badbg" x="568" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="580" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="598" y="20">--ux4g-shadow-2xl</text></g>
+      <g><rect class="badbg" x="852" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="864" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="882" y="20">--ux4g-color-primary</text></g>
+    </g>
+    <g transform="translate(48,306)">
+      <g><rect class="badbg" x="0"   y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="12"  y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="30"  y="20">--ux4g-color-surface</text></g>
+      <g><rect class="badbg" x="284" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="296" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="314" y="20">--ux4g-color-on-surface</text></g>
+      <g><rect class="badbg" x="568" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="580" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="598" y="20">--ux4g-color-error</text></g>
+      <g><rect class="badbg" x="852" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="864" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="882" y="20">--ux4g-font-family-sans</text></g>
+    </g>
+    <g transform="translate(48,342)">
+      <g><rect class="badbg" x="0"   y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="12"  y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="30"  y="20">--ux4g-font-size-sm</text></g>
+      <g><rect class="badbg" x="284" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="296" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="314" y="20">--ux4g-font-size-base</text></g>
+      <g><rect class="badbg" x="568" y="0" width="268" height="30" rx="6" stroke-width="1.1"/><text class="badico" x="580" y="20" font-size="14" font-weight="700">✕</text><text class="badtx" x="598" y="20">--ux4g-font-size-lg</text></g>
+    </g>
+  </g>
+
+  <!-- REAL -->
+  <text class="oktx" x="48" y="410" font-size="13.5" font-weight="700" letter-spacing=".7">ACTUALLY SHIPPED — THE ONLY FIVE THAT RESOLVE</text>
+  <g class="mono" font-size="13.5" transform="translate(48,422)">
+    <g><rect class="okbg" x="0"   y="0" width="212" height="30" rx="6" stroke-width="1.1"/><text class="okico" x="12"  y="20" font-size="13" font-weight="700">✓</text><text class="oktx" x="30"  y="20">--ux4g-radius-sm</text></g>
+    <g><rect class="okbg" x="228" y="0" width="212" height="30" rx="6" stroke-width="1.1"/><text class="okico" x="240" y="20" font-size="13" font-weight="700">✓</text><text class="oktx" x="258" y="20">--ux4g-radius-md</text></g>
+    <g><rect class="okbg" x="456" y="0" width="212" height="30" rx="6" stroke-width="1.1"/><text class="okico" x="468" y="20" font-size="13" font-weight="700">✓</text><text class="oktx" x="486" y="20">--ux4g-radius-lg</text></g>
+    <g><rect class="okbg" x="684" y="0" width="212" height="30" rx="6" stroke-width="1.1"/><text class="okico" x="696" y="20" font-size="13" font-weight="700">✓</text><text class="oktx" x="714" y="20">--ux4g-radius-xl</text></g>
+    <g><rect class="okbg" x="912" y="0" width="212" height="30" rx="6" stroke-width="1.1"/><text class="okico" x="924" y="20" font-size="13" font-weight="700">✓</text><text class="oktx" x="942" y="20">--ux4g-radius-full</text></g>
+  </g>
+
+  <!-- why it matters -->
+  <g transform="translate(48,486)">
+    <rect class="warnbg" x="0" y="0" width="1104" height="98" rx="10" stroke-width="1.3"/>
+    <text class="warn" x="22" y="30" font-size="15" font-weight="700">Why this is worse than a normal docs bug</text>
+    <text class="sub"  x="22" y="56" font-size="14.5">CSS custom properties fail <tspan font-weight="700">silently</tspan>. There is no console warning, no build error, no red squiggle.</text>
+    <g transform="translate(22,66)">
+      <rect class="codebg" x="0" y="0" width="1060" height="24" rx="5" stroke-width="1"/>
+      <text class="code mono" x="12" y="17" font-size="13">padding: var(--ux4g-space-md);   /* documented by UX4G · resolves to nothing · renders as zero padding */</text>
+    </g>
+  </g>
+
+  <text class="muted" x="48" y="606" font-size="12.5">Verified 30 Jul 2026 · reproduce with <tspan class="mono">python3 scripts/audit.py</tspan> · the real API is in skills/ux4g-design-system/tokens.md</text>
+</svg>

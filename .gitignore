@@ -1,0 +1,7 @@
+# Government of India source material — fetched locally, never committed.
+# Regenerate with: python3 scripts/fetch-dbim-manual.py
+skills/dbim-brand-identity/dbim-v3-manual-full-text.txt
+
+.DS_Store
+__pycache__/
+*.pyc

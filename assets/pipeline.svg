@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img"
+     aria-label="How these skills were built: mirror official sources, extract mechanically, verify every claim in CI">
+  <title>Provenance pipeline</title>
+  <style>
+    :root { color-scheme: light dark; }
+    .bg    { fill: #ffffff; }
+    .title { fill: #16121f; }
+    .sub   { fill: #5a5269; }
+    .muted { fill: #7b7389; }
+    .card  { fill: #fdfcff; stroke: #e4def5; }
+    .body  { fill: #5a5269; }
+    .num   { fill: #4a2bc2; }
+    .numbg { fill: #f0ebff; stroke: #cdbdf7; }
+    .arrow { fill: #b9abe6; }
+    .badbg { fill: #fff1f1; stroke: #f3c2c2; }
+    .badtx { fill: #b42222; }
+    .okbg  { fill: #eefaf4; stroke: #a9e2cc; }
+    .oktx  { fill: #03684c; }
+    .strip { fill: #f6f4fd; stroke: #e2dcf6; }
+    @media (prefers-color-scheme: dark) {
+      .bg    { fill: #0d0b14; }
+      .title { fill: #f4f2fa; }
+      .sub   { fill: #b6afc9; }
+      .muted { fill: #8b83a3; }
+      .card  { fill: #14111f; stroke: #2a2340; }
+      .body  { fill: #b6afc9; }
+      .num   { fill: #c3b2ff; }
+      .numbg { fill: #211a38; stroke: #4b3c7d; }
+      .arrow { fill: #574a86; }
+      .badbg { fill: #2a1215; stroke: #6d2b2f; }
+      .badtx { fill: #ff9b9b; }
+      .okbg  { fill: #0e2620; stroke: #2d6b53; }
+      .oktx  { fill: #6ee7b7; }
+      .strip { fill: #191428; stroke: #322a4d; }
+    }
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect class="bg" width="1200" height="430"/>
+
+  <text class="title" x="48" y="50" font-size="27" font-weight="700" letter-spacing="-.4">Where every number comes from</text>
+  <text class="sub" x="48" y="78" font-size="15.5">No values were written from memory. The pipeline below is in <tspan class="mono" font-size="14.5">scripts/</tspan> and runs on every push.</text>
+
+  <!-- steps -->
+  <g transform="translate(48,110)">
+    <!-- 1 -->
+    <g>
+      <rect class="card" x="0" y="0" width="250" height="150" rx="12" stroke-width="1.4"/>
+      <circle class="numbg" cx="28" cy="30" r="15" stroke-width="1.4"/>
+      <text class="num" x="28" y="35" font-size="14" font-weight="700" text-anchor="middle">1</text>
+      <text class="title" x="54" y="35" font-size="15.5" font-weight="700">Mirror the source</text>
+      <text class="body" x="20" y="66" font-size="13">997 files · 81 MB pulled from</text>
+      <text class="body" x="20" y="85" font-size="13">ux4g.gov.in, cdn.ux4g.gov.in,</text>
+      <text class="body" x="20" y="104" font-size="13">doc.ux4g.gov.in, npm and the</text>
+      <text class="body" x="20" y="123" font-size="13">DBIM flipbook.</text>
+    </g>
+    <path class="arrow" d="M262 66 l14 9 l-14 9 z"/>
+    <!-- 2 -->
+    <g transform="translate(288,0)">
+      <rect class="card" x="0" y="0" width="250" height="150" rx="12" stroke-width="1.4"/>
+      <circle class="numbg" cx="28" cy="30" r="15" stroke-width="1.4"/>
+      <text class="num" x="28" y="35" font-size="14" font-weight="700" text-anchor="middle">2</text>
+      <text class="title" x="54" y="35" font-size="15.5" font-weight="700">Extract mechanically</text>
+      <text class="body" x="20" y="66" font-size="13">Parse all 145 CSS files for</text>
+      <text class="body" x="20" y="85" font-size="13">token declarations and class</text>
+      <text class="body" x="20" y="104" font-size="13">selectors. <tspan class="mono" font-size="12">:root</tspan> wins over</text>
+      <text class="body" x="20" y="123" font-size="13">local modifier overrides.</text>
+    </g>
+    <path class="arrow" d="M550 66 l14 9 l-14 9 z"/>
+    <!-- 3 -->
+    <g transform="translate(576,0)">
+      <rect class="card" x="0" y="0" width="250" height="150" rx="12" stroke-width="1.4"/>
+      <circle class="numbg" cx="28" cy="30" r="15" stroke-width="1.4"/>
+      <text class="num" x="28" y="35" font-size="14" font-weight="700" text-anchor="middle">3</text>
+      <text class="title" x="54" y="35" font-size="15.5" font-weight="700">Write the skills</text>
+      <text class="body" x="20" y="66" font-size="13">Reference tables generated</text>
+      <text class="body" x="20" y="85" font-size="13">from the extraction, never</text>
+      <text class="body" x="20" y="104" font-size="13">hand-typed. Prose explains</text>
+      <text class="body" x="20" y="123" font-size="13">what the data means.</text>
+    </g>
+    <path class="arrow" d="M838 66 l14 9 l-14 9 z"/>
+    <!-- 4 -->
+    <g transform="translate(864,0)">
+      <rect class="card" x="0" y="0" width="250" height="150" rx="12" stroke-width="1.4"/>
+      <circle class="numbg" cx="28" cy="30" r="15" stroke-width="1.4"/>
+      <text class="num" x="28" y="35" font-size="14" font-weight="700" text-anchor="middle">4</text>
+      <text class="title" x="54" y="35" font-size="15.5" font-weight="700">Re-verify in CI</text>
+      <text class="body" x="20" y="66" font-size="13">60 assertions re-check every</text>
+      <text class="body" x="20" y="85" font-size="13">hex, dimension, count and</text>
+      <text class="body" x="20" y="104" font-size="13">token against source on</text>
+      <text class="body" x="20" y="123" font-size="13">every push.</text>
+    </g>
+  </g>
+
+  <!-- what it caught -->
+  <text class="title" x="48" y="300" font-size="15.5" font-weight="700">What that caught, that reading the docs would not</text>
+
+  <g transform="translate(48,314)" font-size="13">
+    <g>
+      <rect class="badbg" x="0" y="0" width="360" height="40" rx="8" stroke-width="1.2"/>
+      <text class="badtx" x="14" y="17" font-weight="700">19 of 24 documented tokens are fictional</text>
+      <text class="badtx" x="14" y="33" font-size="12" opacity=".85">UX4G's own llms-full.txt · they fail silently</text>
+    </g>
+    <g transform="translate(376,0)">
+      <rect class="badbg" x="0" y="0" width="360" height="40" rx="8" stroke-width="1.2"/>
+      <text class="badtx" x="14" y="17" font-weight="700">A bare :focus rule leaks page-wide</text>
+      <text class="badtx" x="14" y="33" font-size="12" opacity=".85">components/button.css:46 restyles every focusable element</text>
+    </g>
+    <g transform="translate(752,0)">
+      <rect class="badbg" x="0" y="0" width="360" height="40" rx="8" stroke-width="1.2"/>
+      <text class="badtx" x="14" y="17" font-weight="700">DBIM's line height undershoots WCAG</text>
+      <text class="badtx" x="14" y="33" font-size="12" opacity=".85">1.2× floor vs 1.5× required, 1.7× for Devanagari</text>
+    </g>
+  </g>
+
+  <g transform="translate(48,372)">
+    <rect class="strip" x="0" y="0" width="1104" height="34" rx="7" stroke-width="1"/>
+    <text class="muted mono" x="16" y="22" font-size="12.5">python3 scripts/audit.py   # re-runs all 60 checks against the live sources — takes about a second</text>
+  </g>
+</svg>

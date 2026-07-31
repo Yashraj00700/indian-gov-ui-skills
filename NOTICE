@@ -1,0 +1,71 @@
+NOTICE — sources and attribution
+================================
+
+This repository contains original analysis, reference tables and agent skill files
+written by the repository authors, licensed under the MIT License (see LICENSE).
+
+It is NOT an official Government of India project and is NOT endorsed by MeitY, NeGD,
+NIC, DIC or any government body.
+
+
+Upstream sources
+----------------
+
+1. UX4G Design System 3.0
+   https://ux4g.gov.in  ·  https://cdn.ux4g.gov.in  ·  https://doc.ux4g.gov.in
+   Copyright (c) 2024-2026 Government of India.
+   Licensed under the MIT License.
+
+   Per the UX4G copyright page, the MIT grant covers source code and component
+   libraries, design specifications and guidelines, documentation and examples,
+   visual design assets and icons, Figma files, and design tokens.
+
+   It expressly does NOT cover: Government of India official emblems, the State
+   Emblem (Ashoka Pillar), the National Flag of India, individual department logos,
+   or third-party dependencies. None of those are reproduced here.
+
+   Token values, class names and component inventories in `skills/ux4g-design-system/`
+   were extracted mechanically from the published CSS at cdn.ux4g.gov.in/UX4G@3.0.18/
+   on 30 July 2026.
+
+2. Digital Brand Identity Manual (DBIM), Version 3, January 2025
+   Digital Governance Division, Ministry of Electronics and Information Technology,
+   Government of India, with the Web Technology Division, National Informatics Centre.
+   https://dbimtoolkit.digifootprint.gov.in/dbim-flipbook/
+
+   The manual carries no explicit reproduction grant, so its text is NOT
+   redistributed in this repository.
+
+   `skills/dbim-brand-identity/SKILL.md` and `compliance-matrix.md` are original
+   summaries, restatements of factual requirements, and commentary — not copies of
+   the manual. Readers who want the authoritative wording should run
+   `scripts/fetch-dbim-manual.py`, which retrieves the text locally from the official
+   flipbook, or read the flipbook directly.
+
+3. Guidelines for Indian Government Websites (GIGW) 3.0
+   https://guidelines.gov.in
+   Referenced by clause. Quotations are short and attributed.
+
+4. Web Content Accessibility Guidelines (WCAG) 2.1 / 2.2
+   Copyright (c) W3C. Referenced by success-criterion number.
+
+
+Trademarks
+----------
+
+"UX4G", "DBIM", "GIGW", "Digital India" and related names and emblems are the property
+of their respective owners. They are used here only to identify the standards this
+project documents. No affiliation or endorsement is claimed or implied.
+
+
+Accuracy and liability
+----------------------
+
+Every factual claim in these skills is checked against its source by
+`scripts/audit.py`, and the checks are run in CI. Even so, standards change and
+extraction can drift.
+
+Nothing here is legal advice. Accessibility and compliance obligations for Indian
+government websites arise from the RPwD Act 2016, GIGW and related instruments —
+verify against the primary sources and, where the stakes warrant it, obtain a formal
+accessibility conformance audit. Using these skills does not make a website compliant.

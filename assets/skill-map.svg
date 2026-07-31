@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img"
+     aria-label="Four skills and how an agent routes between them: content and legal, look, code, and flow">
+  <title>Skill routing map</title>
+  <style>
+    :root { color-scheme: light dark; }
+    .bg    { fill: #ffffff; }
+    .title { fill: #16121f; }
+    .sub   { fill: #5a5269; }
+    .muted { fill: #7b7389; }
+    .hub   { fill: #f3efff; stroke: #cdbdf7; }
+    .hubtx { fill: #3d239f; }
+    .wire  { stroke: #c9bdf0; }
+    .card  { fill: #fdfcff; stroke: #e4def5; }
+    .cardh { fill: #4a2bc2; }
+    .name  { fill: #16121f; }
+    .body  { fill: #5a5269; }
+    .tag   { fill: #6b6379; }
+    .pill  { fill: #f4f1fe; stroke: #ddd4f7; }
+    .a1 { fill: #4a2bc2; } .a2 { fill: #0a7c5a; } .a3 { fill: #b4560a; } .a4 { fill: #1f5fbf; }
+    .s1 { stroke: #4a2bc2; } .s2 { stroke: #0a7c5a; } .s3 { stroke: #b4560a; } .s4 { stroke: #1f5fbf; }
+    @media (prefers-color-scheme: dark) {
+      .bg    { fill: #0d0b14; }
+      .title { fill: #f4f2fa; }
+      .sub   { fill: #b6afc9; }
+      .muted { fill: #8b83a3; }
+      .hub   { fill: #1c1630; stroke: #4b3c7d; }
+      .hubtx { fill: #c3b2ff; }
+      .wire  { stroke: #453a6b; }
+      .card  { fill: #14111f; stroke: #2a2340; }
+      .cardh { fill: #9d86ff; }
+      .name  { fill: #f4f2fa; }
+      .body  { fill: #b6afc9; }
+      .tag   { fill: #8b83a3; }
+      .pill  { fill: #1a1529; stroke: #362c56; }
+      .a1 { fill: #a78bfa; } .a2 { fill: #34d399; } .a3 { fill: #fbbf24; } .a4 { fill: #60a5fa; }
+      .s1 { stroke: #a78bfa; } .s2 { stroke: #34d399; } .s3 { stroke: #fbbf24; } .s4 { stroke: #60a5fa; }
+    }
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect class="bg" width="1200" height="700"/>
+
+  <text class="title" x="48" y="52" font-size="27" font-weight="700" letter-spacing="-.4">Four skills, one routing rule</text>
+  <text class="sub" x="48" y="80" font-size="15.5">Your agent loads only what the task needs — the umbrella skill answers "what must be on the page", the other three go deep.</text>
+
+  <!-- hub -->
+  <g transform="translate(430,110)">
+    <rect class="hub" x="0" y="0" width="340" height="56" rx="28" stroke-width="1.6"/>
+    <text class="hubtx" x="170" y="34" font-size="16" font-weight="700" text-anchor="middle">"Build a gov.in portal page"</text>
+  </g>
+
+  <!-- wires -->
+  <g fill="none" stroke-width="2" opacity=".85">
+    <path class="s1 wire" d="M600 166 v34 H180 v42"/>
+    <path class="s2 wire" d="M600 166 v34 H460 v42"/>
+    <path class="s3 wire" d="M600 166 v34 H740 v42"/>
+    <path class="s4 wire" d="M600 166 v34 H1020 v42"/>
+  </g>
+
+  <!-- cards -->
+  <!-- 1 -->
+  <g transform="translate(48,242)">
+    <rect class="card" x="0" y="0" width="264" height="196" rx="12" stroke-width="1.4"/>
+    <rect class="a1" x="0" y="0" width="264" height="4" rx="2"/>
+    <text class="tag"  x="20" y="34" font-size="11.5" font-weight="700" letter-spacing=".8">CONTENT &amp; LEGAL</text>
+    <text class="name mono" x="20" y="60" font-size="14.5" font-weight="700">indian-gov-web-ui</text>
+    <text class="body" x="20" y="88"  font-size="13.5">GIGW 3.0 page requirements,</text>
+    <text class="body" x="20" y="108" font-size="13.5">the WCAG criteria with legal</text>
+    <text class="body" x="20" y="128" font-size="13.5">teeth in India, Devanagari</text>
+    <text class="body" x="20" y="148" font-size="13.5">typesetting, admin panels.</text>
+    <g transform="translate(20,162)">
+      <rect class="pill" x="0" y="0" width="94" height="22" rx="11" stroke-width="1"/>
+      <text class="tag" x="47" y="15" font-size="11" text-anchor="middle" font-weight="600">umbrella</text>
+    </g>
+  </g>
+  <!-- 2 -->
+  <g transform="translate(328,242)">
+    <rect class="card" x="0" y="0" width="264" height="196" rx="12" stroke-width="1.4"/>
+    <rect class="a2" x="0" y="0" width="264" height="4" rx="2"/>
+    <text class="tag"  x="20" y="34" font-size="11.5" font-weight="700" letter-spacing=".8">THE LOOK</text>
+    <text class="name mono" x="20" y="60" font-size="14.5" font-weight="700">dbim-brand-identity</text>
+    <text class="body" x="20" y="88"  font-size="13.5">Colours, Noto Sans scale,</text>
+    <text class="body" x="20" y="108" font-size="13.5">State Emblem lockups,</text>
+    <text class="body" x="20" y="128" font-size="13.5">header/footer anatomy,</text>
+    <text class="body" x="20" y="148" font-size="13.5">80-item compliance matrix.</text>
+    <g transform="translate(20,162)">
+      <rect class="pill" x="0" y="0" width="128" height="22" rx="11" stroke-width="1"/>
+      <text class="tag" x="64" y="15" font-size="11" text-anchor="middle" font-weight="600">177-page manual</text>
+    </g>
+  </g>
+  <!-- 3 -->
+  <g transform="translate(608,242)">
+    <rect class="card" x="0" y="0" width="264" height="196" rx="12" stroke-width="1.4"/>
+    <rect class="a3" x="0" y="0" width="264" height="4" rx="2"/>
+    <text class="tag"  x="20" y="34" font-size="11.5" font-weight="700" letter-spacing=".8">THE CODE</text>
+    <text class="name mono" x="20" y="60" font-size="14.5" font-weight="700">ux4g-design-system</text>
+    <text class="body" x="20" y="88"  font-size="13.5">870 real tokens, 2,669</text>
+    <text class="body" x="20" y="108" font-size="13.5">classes, 52 components,</text>
+    <text class="body" x="20" y="128" font-size="13.5">install paths and the</text>
+    <text class="body" x="20" y="148" font-size="13.5">interop hazards.</text>
+    <g transform="translate(20,162)">
+      <rect class="pill" x="0" y="0" width="116" height="22" rx="11" stroke-width="1"/>
+      <text class="tag" x="58" y="15" font-size="11" text-anchor="middle" font-weight="600">v3.0.18 verified</text>
+    </g>
+  </g>
+  <!-- 4 -->
+  <g transform="translate(888,242)">
+    <rect class="card" x="0" y="0" width="264" height="196" rx="12" stroke-width="1.4"/>
+    <rect class="a4" x="0" y="0" width="264" height="4" rx="2"/>
+    <text class="tag"  x="20" y="34" font-size="11.5" font-weight="700" letter-spacing=".8">THE FLOW</text>
+    <text class="name mono" x="20" y="60" font-size="14.5" font-weight="700">gov-service-patterns</text>
+    <text class="body" x="20" y="88"  font-size="13.5">78 citizen-service patterns</text>
+    <text class="body" x="20" y="108" font-size="13.5">across 209 screen states —</text>
+    <text class="body" x="20" y="128" font-size="13.5">including the lockout and</text>
+    <text class="body" x="20" y="148" font-size="13.5">expiry states teams forget.</text>
+    <g transform="translate(20,162)">
+      <rect class="pill" x="0" y="0" width="122" height="22" rx="11" stroke-width="1"/>
+      <text class="tag" x="61" y="15" font-size="11" text-anchor="middle" font-weight="600">Aadhaar · OTP · UPI</text>
+    </g>
+  </g>
+
+  <!-- routing rule strip -->
+  <g transform="translate(48,478)">
+    <text class="title" x="0" y="0" font-size="16" font-weight="700">The routing rule</text>
+    <g font-size="14">
+      <text class="body" x="0"   y="30">content &amp; legal →</text>
+      <text class="a1 mono" x="128" y="30" font-weight="700">indian-gov-web-ui</text>
+      <text class="body" x="330" y="30">look →</text>
+      <text class="a2 mono" x="388" y="30" font-weight="700">dbim-brand-identity</text>
+      <text class="body" x="620" y="30">code →</text>
+      <text class="a3 mono" x="680" y="30" font-weight="700">ux4g-design-system</text>
+      <text class="body" x="912" y="30">flow →</text>
+      <text class="a4 mono" x="968" y="30" font-weight="700">gov-service-patterns</text>
+    </g>
+  </g>
+
+  <!-- footer note -->
+  <g transform="translate(48,548)">
+    <rect class="card" x="0" y="0" width="1104" height="106" rx="12" stroke-width="1.4"/>
+    <text class="title" x="24" y="32" font-size="14.5" font-weight="700">Skills load on demand, so context stays cheap</text>
+    <text class="body"  x="24" y="58" font-size="13.5">Each skill is a short <tspan class="mono" font-size="12.5">SKILL.md</tspan> your agent reads first; the bulky reference tables load only when it actually needs them.</text>
+    <text class="body"  x="24" y="80" font-size="13.5">Asking about a footer colour pulls in DBIM alone — not 80,000 words about OTP lockout screens.</text>
+  </g>
+</svg>
