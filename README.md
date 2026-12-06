@@ -16,6 +16,8 @@ Works with Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot CLI, Wi
 
 [Install](#install) · [What's inside](#the-four-skills) · [Why it exists](#why-this-exists) · [Compatibility](#agent-compatibility) · [Contributing](CONTRIBUTING.md)
 
+Built by [Raj Bhadane](https://commitment.live/raj-bhadane) at [Indigen Services](https://indigenservices.com), Nashik.
+
 </div>
 
 ---
